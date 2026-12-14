@@ -394,10 +394,10 @@ public class MainActivity extends AppCompatActivity {
 </LinearLayout>
 ```
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot 2026-12-14 224413" src="https://github.com/user-attachments/assets/bfcb9f75-a3a3-4c20-a762-5b082cc9cdfa" />
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-14 224413" src="https://github.com/user-attachments/assets/77952d66-3bab-49e8-aa7a-6a28510777e2" />
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-14 224422" src="https://github.com/user-attachments/assets/05aa902e-8ed0-46c0-9fe5-01bb12838014" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-14 224422" src="https://github.com/user-attachments/assets/6fb94240-1b30-49df-baf0-8d5dd859000e" />
 
 ## RESULT
 Thus a Simple Android Application create a simple calculator using Android Studio is developed and executed successfully.
